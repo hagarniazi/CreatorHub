@@ -11,7 +11,7 @@ export default function Header() {
         <div className="flex items-center gap-6">
           <Link href="/">Home</Link>
           <Link href="/about">About</Link>
-          <Link href="/blog/first-post">Blog</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/dashboard">Dashboard</Link>
         </div>
       </nav>
